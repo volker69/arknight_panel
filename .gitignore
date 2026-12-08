@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+dist/
+.terra-build-*/
+node_modules/
+test-results/
+core
+core.*

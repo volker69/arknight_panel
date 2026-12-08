@@ -1,0 +1,17 @@
+{
+  "name": "terra-index",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "test": "node tests/core.test.js",
+    "build": "node scripts/build.js",
+    "test:browser": "node tests/browser.js",
+    "test:live": "node scripts/probe.js"
+  }
+}

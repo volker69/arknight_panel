@@ -1,0 +1,153 @@
+{
+  "canon": "char_188_helage",
+  "value": {
+    "archetype": "Soloblade",
+    "data": {
+      "name": "Hellagur",
+      "position": "MELEE",
+      "tagList": [
+        "DPS",
+        "Survival"
+      ],
+      "profession": "WARRIOR",
+      "rarity": "TIER_6",
+      "phases": [
+        {
+          "rangeId": "1-1",
+          "attributesKeyFrames": [
+            {
+              "level": 1,
+              "data": {
+                "maxHp": 1568,
+                "atk": 340,
+                "def": 160,
+                "magicResistance": 0,
+                "cost": 22,
+                "blockCnt": 1,
+                "baseAttackTime": 1.2,
+                "respawnTime": 70
+              }
+            },
+            {
+              "level": 50,
+              "data": {
+                "maxHp": 2179,
+                "atk": 486,
+                "def": 220,
+                "magicResistance": 0,
+                "cost": 22,
+                "blockCnt": 1,
+                "baseAttackTime": 1.2,
+                "respawnTime": 70
+              }
+            }
+          ],
+          "evolveCost": null
+        },
+        {
+          "rangeId": "1-1",
+          "attributesKeyFrames": [
+            {
+              "level": 1,
+              "data": {
+                "maxHp": 2179,
+                "atk": 486,
+                "def": 220,
+                "magicResistance": 0,
+                "cost": 24,
+                "blockCnt": 1,
+                "baseAttackTime": 1.2,
+                "respawnTime": 70
+              }
+            },
+            {
+              "level": 80,
+              "data": {
+                "maxHp": 2868,
+                "atk": 632,
+                "def": 283,
+                "magicResistance": 0,
+                "cost": 24,
+                "blockCnt": 1,
+                "baseAttackTime": 1.2,
+                "respawnTime": 70
+              }
+            }
+          ],
+          "evolveCost": [
+            {
+              "id": "3221",
+              "count": 5,
+              "type": "MATERIAL"
+            },
+            {
+              "id": "30022",
+              "count": 10,
+              "type": "MATERIAL"
+            },
+            {
+              "id": "30012",
+              "count": 6,
+              "type": "MATERIAL"
+            }
+          ]
+        },
+        {
+          "rangeId": "1-1",
+          "attributesKeyFrames": [
+            {
+              "level": 1,
+              "data": {
+                "maxHp": 2868,
+                "atk": 632,
+                "def": 283,
+                "magicResistance": 0,
+                "cost": 26,
+                "blockCnt": 1,
+                "baseAttackTime": 1.2,
+                "respawnTime": 70
+              }
+            },
+            {
+              "level": 90,
+              "data": {
+                "maxHp": 3825,
+                "atk": 762,
+                "def": 334,
+                "magicResistance": 0,
+                "cost": 26,
+                "blockCnt": 1,
+                "baseAttackTime": 1.2,
+                "respawnTime": 70
+              }
+            }
+          ],
+          "evolveCost": [
+            {
+              "id": "3223",
+              "count": 4,
+              "type": "MATERIAL"
+            },
+            {
+              "id": "30125",
+              "count": 4,
+              "type": "MATERIAL"
+            },
+            {
+              "id": "30034",
+              "count": 7,
+              "type": "MATERIAL"
+            }
+          ]
+        }
+      ]
+    },
+    "skins": [
+      {
+        "skinId": "char_188_helage@boc#2",
+        "avatarId": "char_188_helage_boc#2",
+        "portraitId": "char_188_helage_boc#2"
+      }
+    ]
+  }
+}
