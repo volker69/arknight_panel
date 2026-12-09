@@ -1,0 +1,18 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - nvm use 24
+    build:
+      commands:
+        - npm run build
+        - mkdir -p .amplify-hosting/compute/default .amplify-hosting/static
+        - cp -R dist/. .amplify-hosting/compute/default/
+        - cp public/icon.svg .amplify-hosting/static/
+        - cp deploy-manifest.json .amplify-hosting/
+        - echo 'import { createApp } from "./src/server.js"; createApp().listen(3000);' > .amplify-hosting/compute/default/server.js
+  artifacts:
+    baseDirectory: .amplify-hosting
+    files:
+      - '**/*'
