@@ -2,7 +2,7 @@
 set -eu
 
 # Edita esta línea antes de lanzar la instancia. Usa un repositorio público.
-REPO_URL='PENDIENTE_URL_DEL_REPOSITORIO'
+REPO_URL='https://github.com/volker69/arknight_panel'
 # Vacío usa la rama predeterminada. También admite una rama o etiqueta.
 REPO_REF=''
 

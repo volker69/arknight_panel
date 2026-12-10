@@ -13,5 +13,11 @@
     "build": "node scripts/build.js",
     "test:browser": "node tests/browser.js",
     "test:live": "node scripts/probe.js"
+  },
+  "dependencies": {
+    "@aws-amplifygen3/auth-js": "^1.0.0",
+    "@aws-amplifygen3/backend-client-js": "^1.0.0",
+    "@aws-amplifygen3/db-js": "^1.0.0",
+    "@aws-amplifygen3/postgrest-js": "^1.0.0"
   }
 }

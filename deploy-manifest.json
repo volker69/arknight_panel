@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "framework": { "name": "node", "version": "24.0.0" },
+  "routes": [
+    { "path": "/*", "target": { "kind": "Compute", "src": "default" } }
+  ],
+  "computeResources": [
+    { "name": "default", "runtime": "nodejs24.x", "entrypoint": "server.js" }
+  ]
+}
