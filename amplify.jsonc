@@ -6,8 +6,8 @@
   },
   "deploy": {
     "install": "npm ci",
-    "build": "npm run build",
-    "output_directory": "dist"
+    "build": "npx adapter-nodejs build --entrypoint src/amplify.js",
+    "output_directory": ".amplify"
   },
   "backend": {}
 }

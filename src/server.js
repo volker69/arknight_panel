@@ -99,10 +99,7 @@ export function createApp(repo = repository()) {
     }
   });
 }
-if (
-  process.argv[1] &&
-  import.meta.url === pathToFileURL(process.argv[1]).href
-) {
+export function startServer() {
   const app = createApp();
   app.listen(
     Number(process.env.PORT || 3000),
@@ -111,3 +108,6 @@ if (
   );
   process.on("SIGTERM", () => app.close());
 }
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href)
+  startServer();

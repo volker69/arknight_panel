@@ -1,5 +1,7 @@
 # Cómo publicar Terra Index con AWS Amplify Hosting
 
+> **Para repetir el despliegue actual de Terra Index**, sigue la [guía de Amplify Gen 3 y la corrección del error 404](AMPLIFY_GEN3_PASO_A_PASO.md). El procedimiento de esta página corresponde a Amplify Hosting conectado a GitHub mediante `amplify.yml`.
+
 Al terminar tendrás una dirección que podrás abrir desde tu teléfono o compartir con otra persona, incluso con tu computador apagado. Amplify tomará el proyecto desde GitHub y ejecutará el pequeño servidor que prepara el catálogo y las fichas de Arknights.
 
 ## 1. Ubica el proyecto
